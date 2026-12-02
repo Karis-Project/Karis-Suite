@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**FTT Suite** does not collect, store, transmit, or share any user data whatsoever.
+**Karis Suite** does not collect, store, transmit, or share any user data whatsoever.
 
 ## Data Collection
 
