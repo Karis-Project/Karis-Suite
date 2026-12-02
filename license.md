@@ -1,6 +1,6 @@
 All Rights Reserved
 
-Copyright (c) 2026 [FanumTalksTech]
+Copyright (c) 2026 [Karis]
 
 This repository and its contents are provided for public viewing and personal use only.
 
