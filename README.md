@@ -1,6 +1,6 @@
 <div align="center">
 
-  # FTT Suite
+  # Karis Suite
 
 *A powerful, all-in-one desktop utility designed to monitor system health, optimize performance, and manage your software ecosystem with a modern, intuitive interface.*
 
@@ -21,7 +21,7 @@
 
 ## 🚀 Looking for a lighter version?
 If you only need the automated app installer and basic optimization features without the full system monitoring suite, download our dedicated lightweight tool:
-👉 **[FTT App Installation and Optimizer](https://github.com/fanumtalkstech/FTT-App-Installation-and-Optimizer)**
+👉 **[Karis App Installation and Optimizer](https://github.com/fanumtalkstech/Karis-App-Installation-and-Optimizer)**
 
 ---
 
@@ -31,7 +31,7 @@ If you only need the automated app installer and basic optimization features wit
 - **Deep Diagnostics** — Comprehensive hardware checks for battery health, disk status, memory usage, and thermal performance.
 - **Modern UI** — An iOS-inspired Master-Detail sidebar interface for seamless, intuitive navigation.
 - **Customizable Theme** — Integrated accent color engine to tailor the look and feel of your workspace.
-- **Smart Update Engine** — Automatic version tracking with independent update checks for both the FTT Suite and the FTT Optimizer.
+- **Smart Update Engine** — Automatic version tracking with independent update checks for both the Karis Suite and the Karis Optimizer.
 - **Native Performance** — Built with .NET 8.0 for a fast, responsive, and lightweight experience with no heavy web-based runtimes.
 
 ---
@@ -59,7 +59,7 @@ If you only need the automated app installer and basic optimization features wit
 
 - **System Safety:** This tool performs low-level hardware diagnostics and system configuration. While designed to be safe, modifications to Windows settings can have unintended consequences. **Creating a System Restore Point before applying major optimizations is strongly recommended.**
 - **Use at your own risk:** The author is not responsible for any data loss, system instability, or other damage resulting from the use of this tool.
-- **Repository Support:** This tool tracks releases from [FTT-Suite](https://github.com/fanumtalkstech/FTT-Suite) and [FTT-App-Installation-and-Optimizer](https://github.com/fanumtalkstech/FTT-App-Installation-and-Optimizer). Please check the issues tab if you encounter any connectivity or update-check failures.
+- **Repository Support:** This tool tracks releases from [Karis-Suite](https://github.com/fanumtalkstech/Karis-Suite) and [Karis-App-Installation-and-Optimizer](https://github.com/fanumtalkstech/Karis-App-Installation-and-Optimizer). Please check the issues tab if you encounter any connectivity or update-check failures.
 
 ---
 
