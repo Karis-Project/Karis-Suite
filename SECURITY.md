@@ -4,7 +4,7 @@
 ## Supported Versions
 
 
-The following versions of **FTT Suite** are currently receiving security updates:
+The following versions of **Karis Suite** are currently receiving security updates:
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -13,7 +13,7 @@ The following versions of **FTT Suite** are currently receiving security updates
 | 2.0 Beta 1  | :x: |
 | 1.0  | :x: |
 
-The following versions of **FTT Optimization and App Installer** are currently receiving security updates:
+The following versions of **Karis Optimization and App Installer** are currently receiving security updates:
 | Version | Supported          |
 | ------- | ------------------ |
 | 1.1   | :white_check_mark: |
@@ -29,7 +29,7 @@ The following versions of **FTT Optimization and App Installer** are currently r
 
 If you discover a security vulnerability in this project, please report it by emailing:
 
-📧 **fanumtax.westsidebeamrp@gmail.com**
+📧 **masonm.karis@gmail.com**
 
 Please include as much detail as possible, such as:
 - A description of the vulnerability
